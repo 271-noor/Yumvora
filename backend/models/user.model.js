@@ -3,7 +3,7 @@
 // Authentication model for user registration and login
 // create user schema with fullName, email, password, and mobile fields
 
-import mongoose, { trusted } from "mongoose";
+import mongoose from "mongoose";
 
 const userSchema = new mongoose.Schema( {
     fullName : {
@@ -31,6 +31,6 @@ const userSchema = new mongoose.Schema( {
 
 // Create user model
 
-const User = mongoose.model("User", users)
+const User = mongoose.model("User", userSchema)
 
 export default User
